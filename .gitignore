@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+~$*.xlsm
+~$*.xlsx
+*.tmp
+_*.ps1
